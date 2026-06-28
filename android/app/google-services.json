@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "49495292210",
+    "project_id": "elearningproject-c3526",
+    "storage_bucket": "elearningproject-c3526.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:49495292210:android:05fa3bda3392abe9f2ff2b",
+        "android_client_info": {
+          "package_name": "com.example.e_learning_project"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBkjmOOdwbjm7KArokcFOg_86axuy93WN0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:49495292210:android:b287795409162cb3f2ff2b",
+        "android_client_info": {
+          "package_name": "com.example.p10_firebase_rianti"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBkjmOOdwbjm7KArokcFOg_86axuy93WN0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
